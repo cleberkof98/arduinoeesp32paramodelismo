@@ -4,7 +4,7 @@ Repositório de Arduino e ESP32 para Modelismo
 
 - O tema e o objetivo, na frase que você escreveu no começo;
 Tema: Arduino e ESP32 para Modelismo
-Objetivo: riar um segundo cérebro baseado nos ensinamentos do Arduino e ESP32 30 pinos Devkit V1 , dos canais Brincando com Idéias, Arduíno para Modelismo e do Laboratório de Circuitos e suas metodologias para o desenvolvimento de projetos.
+Objetivo: Criar um segundo cérebro baseado nos ensinamentos do Arduino e ESP32 30 pinos Devkit V1 , dos canais Brincando com Idéias, Arduíno para Modelismo e do Laboratório de Circuitos e suas metodologias para o desenvolvimento de projetos.
 
 
 - As fontes que entraram, e por que você confia nelas;
